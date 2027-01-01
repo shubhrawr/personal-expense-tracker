@@ -1,0 +1,14 @@
+[
+    {
+        "amount": 4000.0,
+        "category": "TRVEL"
+    },
+    {
+        "amount": 200.0,
+        "category": "Food"
+    },
+    {
+        "amount": 10000.0,
+        "category": "Rent"
+    }
+]
