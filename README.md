@@ -27,7 +27,7 @@ No external Python libraries are required.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/personal-expense-tracker.git
+git clone https://github.com/shubhrawr/personal-expense-tracker.git
 ```
 
 ### 2. Navigate to the project directory
